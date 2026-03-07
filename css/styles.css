@@ -29,10 +29,6 @@ body {
     letter-spacing: 0.02em;
 }
 
-a:hover {
-    color: #404bbf;
-}
-
 a {
     text-decoration: none;
     color: currentColor; 
@@ -61,7 +57,6 @@ a {
 
  .header>.container {
      display: flex;
-     justify-content: center;
      align-items: center;
  }
 
@@ -273,7 +268,6 @@ a {
     border: 1px solid #8e8f99;
     background: #f4f4fd;
     border-radius: 4px;
-    width: 264px;
     height: 112px;
 }
 
